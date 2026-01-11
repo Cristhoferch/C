@@ -1,0 +1,15 @@
+C:\Users\CRISTHOFER\Documents\arrays\matrices\bin\Debug\net10.0\matrices.exe
+C:\Users\CRISTHOFER\Documents\arrays\matrices\bin\Debug\net10.0\matrices.deps.json
+C:\Users\CRISTHOFER\Documents\arrays\matrices\bin\Debug\net10.0\matrices.runtimeconfig.json
+C:\Users\CRISTHOFER\Documents\arrays\matrices\bin\Debug\net10.0\matrices.dll
+C:\Users\CRISTHOFER\Documents\arrays\matrices\bin\Debug\net10.0\matrices.pdb
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.AssemblyInfoInputs.cache
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.AssemblyInfo.cs
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.csproj.CoreCompileInputs.cache
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.sourcelink.json
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.dll
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\refint\matrices.dll
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.pdb
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\matrices.genruntimeconfig.cache
+C:\Users\CRISTHOFER\Documents\arrays\matrices\obj\Debug\net10.0\ref\matrices.dll
